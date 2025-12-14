@@ -1,0 +1,15 @@
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\bin\Debug\net8.0\Sem3_CourseWork.exe
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\bin\Debug\net8.0\Sem3_CourseWork.deps.json
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\bin\Debug\net8.0\Sem3_CourseWork.runtimeconfig.json
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\bin\Debug\net8.0\Sem3_CourseWork.dll
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\bin\Debug\net8.0\Sem3_CourseWork.pdb
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.AssemblyInfoInputs.cache
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.AssemblyInfo.cs
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.csproj.CoreCompileInputs.cache
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.sourcelink.json
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.dll
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\refint\Sem3_CourseWork.dll
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.pdb
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\Sem3_CourseWork.genruntimeconfig.cache
+C:\Users\lysov.2020\source\repos\Sem3_CourseWork\Sem3_CourseWork\obj\Debug\net8.0\ref\Sem3_CourseWork.dll

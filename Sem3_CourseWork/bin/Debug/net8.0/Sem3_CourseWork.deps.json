@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Sem3_CourseWork/1.0.0": {
+        "runtime": {
+          "Sem3_CourseWork.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Sem3_CourseWork/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
